@@ -37,6 +37,11 @@
 
 逐步操作、失败处理和恢复边界见 [完整安装教程](skills/kindle-weread-setup/references/guide.md)。
 
+## 进阶文档
+
+- **[MTP 设备适配与故障排查](skills/kindle-weread-setup/references/mtp-troubleshooting.md)** - 针对较新 Kindle 设备（如 KPW 12 代）的 MTP 协议特殊处理
+- **[跨版本升级流程](skills/kindle-weread-setup/references/upgrade-procedures.md)** - 主版本升级的全新安装流程与兼容性问题解决
+
 ## 附带工具
 
 命令示例中的 `F:\` 只是示例；**先确认真实 Kindle 盘符**，不要直接照抄。
